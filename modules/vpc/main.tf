@@ -26,6 +26,7 @@ resource "aws_subnet" "public" {
   }
 }
 
+
 resource "aws_route_table" "public" {
   vpc_id = aws_vpc.main.id 
 
@@ -34,6 +35,6 @@ resource "aws_route_table" "public" {
     gateway_id = aws_internet_gateway.main
   }
   tags= {
-    Name = "Public-route-service"
+    Name = "Public-route-service    "
     }
 }
